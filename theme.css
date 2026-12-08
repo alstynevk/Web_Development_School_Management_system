@@ -1,0 +1,211 @@
+:root {
+  --emerald-950: #0d261e;
+  --emerald-900: #14362b;
+  --emerald-800: #1d4d3d;
+  --gold-500: #c59b27;
+  --gold-100: #fbf4de;
+  --ivory-bg: #faf8f5;
+  --surface: #ffffff;
+  --ink: #1c1917;
+  --muted: #6b6560;
+  --border: #e7e2da;
+  --sage-bg: #e3f2eb;
+  --sage-text: #165b3e;
+  --amber-bg: #fef3d6;
+  --amber-text: #925c0b;
+  --rose-bg: #fde8e8;
+  --rose-text: #9b1c1c;
+  --radius: 14px;
+  --serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--sans);
+  background: var(--ivory-bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.layout { display: flex; min-height: 100vh; }
+
+/* Signature Forest-Emerald Rail */
+.rail {
+  width: 268px;
+  background: linear-gradient(180deg, var(--emerald-900) 0%, var(--emerald-950) 100%);
+  color: #f5f2eb;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.crest {
+  padding: 0 10px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.crest-title {
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  letter-spacing: 0.01em;
+}
+.crest-title span { color: var(--gold-500); }
+.crest-sub {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(245, 242, 235, 0.65);
+  margin-top: 4px;
+}
+
+.nav { display: flex; flex-direction: column; gap: 8px; margin-top: 24px; }
+.nav-item {
+  background: transparent;
+  border: 1px solid transparent;
+  color: rgba(245, 242, 235, 0.8);
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-family: var(--sans);
+  font-size: 0.94rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+.nav-item:hover { background: rgba(255, 255, 255, 0.08); color: #ffffff; }
+.nav-item.active {
+  background: var(--emerald-800);
+  border-color: rgba(197, 155, 39, 0.45);
+  color: #ffffff;
+  box-shadow: inset 3px 0 0 var(--gold-500);
+}
+
+.rail-footer {
+  font-size: 0.75rem;
+  color: rgba(245, 242, 235, 0.6);
+  padding: 16px 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.rail-footer strong { color: #f5f2eb; display: block; margin-bottom: 2px; }
+
+/* Workspace */
+.workspace { flex: 1; padding: 34px 40px; max-width: 1320px; margin: 0 auto; width: 100%; }
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 26px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.page-title { font-family: var(--serif); font-size: 2rem; color: var(--emerald-900); line-height: 1.2; }
+.page-meta { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+
+/* KPI Ribbon */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-bottom: 26px;
+}
+.metric-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--emerald-900);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+.metric-card.gold { border-top-color: var(--gold-500); }
+.metric-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.metric-value { font-family: var(--serif); font-size: 1.85rem; color: var(--ink); margin-top: 4px; }
+
+/* Panels & Forms */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 10px rgba(20, 54, 43, 0.03);
+}
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 12px; flex-wrap: wrap; }
+.card-title { font-family: var(--serif); font-size: 1.3rem; color: var(--emerald-900); }
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+input, select {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fdfcfa;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--ink);
+  width: 100%;
+}
+input:focus, select:focus { outline: none; border-color: var(--emerald-800); background: #fff; }
+
+.btn-primary {
+  background: var(--emerald-900);
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary:hover { background: var(--emerald-800); }
+.btn-outline {
+  background: transparent;
+  color: var(--emerald-900);
+  border: 1px solid var(--emerald-900);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-danger {
+  background: var(--rose-bg);
+  color: var(--rose-text);
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Tables & Semantic Pills */
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { text-align: left; padding: 13px 12px; border-bottom: 1px solid var(--border); }
+th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+
+.pill {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.pill-sage { background: var(--sage-bg); color: var(--sage-text); }
+.pill-amber { background: var(--amber-bg); color: var(--amber-text); }
+.pill-rose { background: var(--rose-bg); color: var(--rose-text); }
+.pill-gold { background: var(--gold-100); color: #7a5c0c; }
+
+.toggle-group { display: flex; gap: 6px; }
+.toggle-btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.toggle-btn.active-Present { background: var(--sage-bg); color: var(--sage-text); border-color: var(--sage-text); }
+.toggle-btn.active-Late { background: var(--amber-bg); color: var(--amber-text); border-color: var(--amber-text); }
+.toggle-btn.active-Absent { background: var(--rose-bg); color: var(--rose-text); border-color: var(--rose-text); }

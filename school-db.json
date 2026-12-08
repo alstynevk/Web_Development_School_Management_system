@@ -1,0 +1,146 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "admissionNo": "VRT-2026-101",
+      "fullName": "Ishaan Deshmukh",
+      "grade": "Grade 10",
+      "section": "A",
+      "house": "Emerald",
+      "guardianName": "Rajesh Deshmukh",
+      "guardianPhone": "+91 98450 22114",
+      "status": "Enrolled"
+    },
+    {
+      "id": 2,
+      "admissionNo": "VRT-2026-102",
+      "fullName": "Diya Kulkarni",
+      "grade": "Grade 10",
+      "section": "A",
+      "house": "Sapphire",
+      "guardianName": "Sunita Kulkarni",
+      "guardianPhone": "+91 98450 33412",
+      "status": "Enrolled"
+    },
+    {
+      "id": 3,
+      "admissionNo": "VRT-2026-103",
+      "fullName": "Kabir Nadkarni",
+      "grade": "Grade 9",
+      "section": "B",
+      "house": "Amber",
+      "guardianName": "Vikram Nadkarni",
+      "guardianPhone": "+91 98450 77821",
+      "status": "Enrolled"
+    },
+    {
+      "id": 4,
+      "admissionNo": "VRT-2026-104",
+      "fullName": "Saanvi Joshi",
+      "grade": "Grade 10",
+      "section": "B",
+      "house": "Crimson",
+      "guardianName": "Meenakshi Joshi",
+      "guardianPhone": "+91 98450 99204",
+      "status": "Enrolled"
+    },
+    {
+      "id": 5,
+      "admissionNo": "VRT-2026-105",
+      "fullName": "Aryan Patil",
+      "grade": "Grade 8",
+      "section": "A",
+      "house": "Emerald",
+      "guardianName": "Suresh Patil",
+      "guardianPhone": "+91 98450 55109",
+      "status": "Enrolled"
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "date": "2026-12-08",
+      "status": "Present",
+      "note": "On time"
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "date": "2026-12-08",
+      "status": "Present",
+      "note": "On time"
+    },
+    {
+      "id": 3,
+      "studentId": 3,
+      "date": "2026-12-08",
+      "status": "Late",
+      "note": "School bus delay"
+    },
+    {
+      "id": 4,
+      "studentId": 4,
+      "date": "2026-12-08",
+      "status": "Absent",
+      "note": "Parent notified \u2014 fever"
+    },
+    {
+      "id": 5,
+      "studentId": 5,
+      "date": "2026-12-08",
+      "status": "Present",
+      "note": "On time"
+    }
+  ],
+  "examinations": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "term": "Mid-Term 2026",
+      "subject": "Mathematics",
+      "maxMarks": 100,
+      "marksObtained": 94
+    },
+    {
+      "id": 2,
+      "studentId": 1,
+      "term": "Mid-Term 2026",
+      "subject": "English Literature",
+      "maxMarks": 100,
+      "marksObtained": 89
+    },
+    {
+      "id": 3,
+      "studentId": 2,
+      "term": "Mid-Term 2026",
+      "subject": "Science",
+      "maxMarks": 100,
+      "marksObtained": 96
+    },
+    {
+      "id": 4,
+      "studentId": 3,
+      "term": "Mid-Term 2026",
+      "subject": "Computer Science",
+      "maxMarks": 100,
+      "marksObtained": 82
+    },
+    {
+      "id": 5,
+      "studentId": 4,
+      "term": "Mid-Term 2026",
+      "subject": "Social Studies",
+      "maxMarks": 100,
+      "marksObtained": 78
+    },
+    {
+      "id": 6,
+      "studentId": 5,
+      "term": "Mid-Term 2026",
+      "subject": "Mathematics",
+      "maxMarks": 100,
+      "marksObtained": 91
+    }
+  ]
+}
